@@ -9,8 +9,10 @@ The goal is to answer real business-style questions, extract insights, and pract
 ## 📁 Project Structure
 
 ```
-Week_2_SQL_Project/
+netflix-sql-analysis/
 │── week2_project_netflix_sql.ipynb # Full notebook with observations
+│── dataset # Netflix Dataset
+│ ├── netflix_titles.csv
 │── queries/ # All SQL queries used in analysis
 │ ├── A1_movies_vs_tv.sql
 │ ├── A2_titles_per_rating.sql
@@ -26,7 +28,7 @@ Week_2_SQL_Project/
 │ ├── D1_top_genres.sql
 │ ├── D2_common_director.sql
 │ ├── D3_first_last_titles.sql
-│── screenshots/ # (Optional) Screenshots of query results
+│── screenshots/ # Screenshots of query results
 │ ├── A1_movies_vs_tv.png
 │ ├── A2_titles_per_rating.png
 │ └── ... etc
